@@ -1,0 +1,58 @@
+{
+  "$schema": "https://claude.ai/schemas/claude-settings.json",
+  "_comment": "Place this file at <your-android-project>/.claude/settings.json",
+
+  "mcpServers": {
+    "android-dev": {
+      "command": "node",
+      "args": ["PATH_TO_SKILL/scripts/mcp-server/index.js"],
+      "env": {
+        "ANDROID_HOME": "${env:ANDROID_HOME}",
+        "PATH": "${env:PATH}"
+      }
+    }
+  },
+
+  "permissions": {
+    "allow": [
+      "Bash(adb *)",
+      "Bash(adb devices*)",
+      "Bash(adb install*)",
+      "Bash(adb push*)",
+      "Bash(adb pull*)",
+      "Bash(adb logcat*)",
+      "Bash(adb shell am *)",
+      "Bash(adb shell pm *)",
+      "Bash(adb shell dumpsys *)",
+      "Bash(adb shell settings *)",
+      "Bash(adb shell input *)",
+      "Bash(adb shell screencap *)",
+      "Bash(adb shell screenrecord *)",
+      "Bash(adb forward *)",
+      "Bash(adb reverse *)",
+      "Bash(adb reboot*)",
+      "Bash(adb exec-out *)",
+      "Bash(./gradlew *)",
+      "Bash(gradle *)",
+      "Bash(emulator *)",
+      "Bash(avdmanager *)",
+      "Bash(sdkmanager *)",
+      "Bash(apkanalyzer *)",
+      "Bash(aapt2 *)",
+      "Bash(bundletool *)",
+      "Bash(keytool *)",
+      "Bash(apksigner *)",
+      "Bash(studio *)",
+      "Bash(scrcpy *)",
+      "Bash(ktlint *)",
+      "Bash(ktfmt *)",
+      "Bash(java *)",
+      "Bash(javac *)"
+    ],
+    "deny": [
+      "Bash(adb shell rm -rf /*)",
+      "Bash(adb shell dd *)",
+      "Bash(rm -rf $ANDROID_HOME*)"
+    ]
+  }
+}

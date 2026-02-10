@@ -1,0 +1,15 @@
+{
+  "name": "android-dev-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Android development tools (ADB, Gradle, Emulator, SDK)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo 'no tests yet'"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "android", "adb", "gradle", "emulator"],
+  "license": "MIT"
+}
